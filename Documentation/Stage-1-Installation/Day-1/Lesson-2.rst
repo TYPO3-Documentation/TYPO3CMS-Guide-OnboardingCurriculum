@@ -83,10 +83,11 @@ Learning resources
 
 * `Official TYPO3 Website <https://typo3.org/>`__
 * `TYPO3 Documentation <https://docs.typo3.org>`__
-* :ref:`Users and groups <t3coreapi:access-users-groups>`
 * `Smart Content Management by TYPO3 <https://typo3.org/cms/features/smart-content-management>`__
-* `The TYPO3 Backend and Login <https://docs.typo3.org/m/typo3/tutorial-getting-started/12.4/en-us/Concepts/Backend/Index.html>`__
-
+* `Introduction to the TYPO3 Backend <https://docs.typo3.org/permalink/t3start:backend>`__
+* `Logging in to the TYPO3 Backend <https://docs.typo3.org/permalink/t3start:backend-login>`__
+* `Creating pages in the TYPO3 page tree <https://docs.typo3.org/permalink/t3editors:pages-creating>`__
+* `Creating content in the TYPO3 Backend <https://docs.typo3.org/permalink/t3editors:content-creating>`__
 
 .. _s1-d1-l2-teacher:
 
